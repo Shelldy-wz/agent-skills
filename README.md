@@ -6,6 +6,15 @@
 
 A collection of self-built Agent Skills. Each skill lives in its own folder with `SKILL.md`, reference templates and docs.
 
+## 为什么做这个 skill
+
+安排长任务时，如果只靠一个会话把任务一项一项串行处理，往往要等很久才拿到结果，token 消耗也高。这个 skill 让父 Agent 先判断是否值得拆分，再把任务拆成可并行的轮次与子任务，并允许按角色指定不同模型：
+
+- 查资料、日常执行 → 用性价比高的模型；
+- 决策、检查与验收 → 只在关键节点交给更贵的顶尖模型。
+
+这样既缩短长任务的整体耗时，也把贵模型的 token 花在刀刃上。
+
 ## 目录
 
 | Skill | 说明 | 版本 |
