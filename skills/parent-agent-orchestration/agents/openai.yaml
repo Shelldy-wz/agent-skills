@@ -1,0 +1,6 @@
+interface:
+  display_name: "父 Agent 分派编排"
+  short_description: "拆轮次与子任务、按指定模型分派、验收子任务并汇总汇报"
+  default_prompt: "使用 $parent-agent-orchestration 把本次任务拆成轮次与子任务，先确认输入与模型分配，再派发、验收并汇总。"
+policy:
+  allow_implicit_invocation: true
